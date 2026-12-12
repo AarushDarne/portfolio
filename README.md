@@ -28,15 +28,17 @@ Drop the folder on GitHub Pages, Netlify, Cloudflare Pages or Vercel and it work
 
 | What | Where |
 | --- | --- |
-| Name, headline, intro | `index.html`, `.hero` |
-| Recent items | `index.html`, `.recent-list` |
-| Projects | `work.html`, `.projects` |
+| Recent items, projects, write ups | `content.js` |
+| Email address, GitHub and LinkedIn | `content.js` |
+| Case study and write-up links | `content.js` (the `caseStudy` and `url` fields) |
+| Name, headline, intro, availability | each page, `.hero` or `.page-head` |
 | About and stack | `about.html` |
-| Write ups, dates, reading times | `write-ups.html` |
 | Contact copy and first-message list | `contact.html` |
-| Email address | every `mailto:` link (currently `hello@aarush.dev`) |
-| Social links | `contact.html`, `.contact-links` |
-| Case study and write-up links | any `href="#"` with a `data-placeholder` attribute |
+| Colors, spacing, type sizes | `styles.css` |
+
+`content.js` is the place to change placeholder content. Edit the object at the top, save, reload. Leave a URL as `""` while it is still a placeholder; filling it in turns the dead `#` link into a real one.
+
+The HTML also contains a copy of the recent list, the projects and the write ups so the site still reads without JavaScript. That copy is replaced from `content.js` on load, so ignore it and edit `content.js` instead.
 
 The three projects, the dates and the gym/courier/surveyor details are plausible placeholders. Replace them with real ones before publishing.
 
@@ -58,7 +60,8 @@ about.html       about
 write-ups.html   writing index
 contact.html     contact
 styles.css       tokens, layout, responsive rules
-script.js        theme toggle and small-screen menu
+content.js       placeholder copy and links (edit this)
+script.js        renders content.js, theme toggle, small-screen menu
 fonts/           Cascadia Code variable woff2 + OFL license
 ```
 

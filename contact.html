@@ -98,10 +98,11 @@
   </div>
 
   <div class="wrap page-body">
-    <a class="mail" href="mailto:hello@aarush.dev">hello@aarush.dev</a>
+    <!-- Email and social links are filled in from content.js; this markup is the no-JS fallback. -->
+    <a class="mail" href="mailto:hello@aarush.dev" data-email>hello@aarush.dev</a>
     <div class="contact-links">
-      <a href="#" data-placeholder="GitHub profile URL">GitHub</a>
-      <a href="#" data-placeholder="LinkedIn profile URL">LinkedIn</a>
+      <a href="#" data-social="github" data-placeholder="GitHub profile URL">GitHub</a>
+      <a href="#" data-social="linkedin" data-placeholder="LinkedIn profile URL">LinkedIn</a>
     </div>
 
     <div class="brief">
@@ -128,6 +129,7 @@
   </div>
 </footer>
 
+<script src="content.js" defer></script>
 <script src="script.js" defer></script>
 </body>
 </html>
