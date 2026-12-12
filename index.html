@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aarush — software developer</title>
+<meta name="description" content="Aarush builds booking, billing and internal tools for small teams — from the first screen to the deploy.">
+<meta name="theme-color" content="#f3eee3">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Aarush — software developer">
+<meta property="og:description" content="Booking, billing and internal tools for small teams. One developer from the first screen to the deploy.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23f3eee3'/%3E%3Ccircle cx='16' cy='16' r='5' fill='%23d97757'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+<script>
+  (function () {
+    var theme = 'light';
+    try {
+      var saved = localStorage.getItem('theme');
+      if (saved === 'dark' || saved === 'light') {
+        theme = saved;
+      } else if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
+        theme = 'dark';
+      }
+    } catch (error) {}
+    document.documentElement.dataset.theme = theme;
+    var themeColor = document.querySelector('meta[name="theme-color"]');
+    if (themeColor) {
+      themeColor.setAttribute('content', theme === 'dark' ? '#0c1420' : '#f3eee3');
+    }
+  })();
+</script>
+<noscript>
+  <style>
+    .theme-toggle,
+    .nav-toggle {
+      display: none;
+    }
+    @media (max-width: 760px) {
+      .site-nav {
+        display: flex;
+        order: 4;
+        width: 100%;
+        gap: 16px;
+        margin-left: 0;
+        padding-top: 8px;
+        border-top: 1px solid var(--line-soft);
+      }
+      .site-nav a {
+        font-size: 13px;
+      }
+    }
+  </style>
+</noscript>
+</head>
+<body id="top">
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html" aria-label="Aarush, home">
+      <span>Aarush</span><span class="brand-dot" aria-hidden="true">.</span>
+    </a>
+
+    <nav class="site-nav" id="site-nav" aria-label="Sections">
+      <a href="work.html">Work</a>
+      <a href="about.html">About</a>
+      <a href="write-ups.html">Write ups</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+
+    <div class="header-tools">
+      <button class="icon-btn theme-toggle" type="button" aria-label="Switch to dark theme">
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="4"></circle>
+          <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+        </svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+        </svg>
+      </button>
+      <button class="icon-btn nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+        <svg class="icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M4 7h16M4 12h16M4 17h16"></path>
+        </svg>
+        <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M18 6 6 18M6 6l12 12"></path>
+        </svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="meta">Software developer <span aria-hidden="true">—</span> available from March</p>
+        <h1 id="hero-title">I build the web apps small teams run on</h1>
+        <p class="lede">Booking, billing, internal tools — the software a business opens every morning. One developer from the first screen to the deploy.</p>
+        <div class="hero-actions">
+          <a class="btn" href="work.html">See the work</a>
+          <a class="quiet-link" href="mailto:hello@aarush.dev">hello@aarush.dev</a>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <figure class="preview" role="img" aria-label="Plot, a gym booking app: today's sessions with times, class names, instructors and capacity, including a waitlist and a checked-in count">
+          <div class="pv-bar">
+            <span class="pv-mark" aria-hidden="true"></span>
+            <span class="pv-brand">Plot</span>
+            <span class="pv-url">plot.gym/today</span>
+            <span class="pv-date">Thu 12</span>
+          </div>
+          <div class="pv-body">
+            <div class="pv-head">
+              <p class="pv-title">Today</p>
+              <p class="pv-stats">12 sessions · 148 booked</p>
+            </div>
+            <ul class="pv-list">
+              <li class="pv-row">
+                <span class="pv-time">06:30</span>
+                <span class="pv-what"><span class="pv-name">Bouldering intro</span><span class="pv-who">Maya · Studio 2</span></span>
+                <span class="pv-track"><span class="pv-fill" style="--w:79%"></span></span>
+                <span class="pv-count">11/14</span>
+              </li>
+              <li class="pv-row">
+                <span class="pv-time">09:00</span>
+                <span class="pv-what"><span class="pv-name">Rope skills</span><span class="pv-who">Tom · Wall 4</span></span>
+                <span class="pv-track"><span class="pv-fill" style="--w:80%"></span></span>
+                <span class="pv-count">8/10</span>
+              </li>
+              <li class="pv-row">
+                <span class="pv-time">12:15</span>
+                <span class="pv-what"><span class="pv-name">Lunch session</span><span class="pv-who">Drop-in · Studio 1</span></span>
+                <span class="pv-track"><span class="pv-fill" style="--w:100%"></span></span>
+                <span class="pv-count">14/14</span>
+              </li>
+              <li class="pv-row is-next">
+                <span class="pv-time">18:00</span>
+                <span class="pv-what"><span class="pv-name">Technique class</span><span class="pv-who">Maya · Studio 2</span></span>
+                <span class="pv-track"><span class="pv-fill" style="--w:75%"></span></span>
+                <span class="pv-count">9/12</span>
+              </li>
+            </ul>
+            <div class="pv-foot">
+              <span>waitlist 3</span>
+              <span>doors 06:00</span>
+              <span>41 checked in</span>
+            </div>
+          </div>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="recent-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="meta">Recently</p>
+        <h2 id="recent-title">What I finished last</h2>
+      </div>
+
+      <ul class="recent-list">
+        <li class="recent-row">
+          <a href="write-ups.html">
+            <span class="r-kind">Write up</span>
+            <span class="r-title">The migration that took three weekends</span>
+            <span class="r-date">Nov 2026</span>
+          </a>
+        </li>
+        <li class="recent-row">
+          <a href="write-ups.html">
+            <span class="r-kind">Write up</span>
+            <span class="r-title">A spreadsheet beat my first build for a year</span>
+            <span class="r-date">Aug 2026</span>
+          </a>
+        </li>
+        <li class="recent-row">
+          <a href="work.html">
+            <span class="r-kind">Work</span>
+            <span class="r-title">Plot, booking and rosters for three climbing gyms</span>
+            <span class="r-date">2025</span>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <span>Aarush — software developer</span>
+    <nav class="footer-nav" aria-label="Footer">
+      <a href="work.html">Work</a>
+      <a href="about.html">About</a>
+      <a href="write-ups.html">Write ups</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <span class="footer-note">Built with plain HTML and CSS. No framework, no analytics, no cookie banner.</span>
+  </div>
+</footer>
+
+<script src="script.js" defer></script>
+</body>
+</html>
