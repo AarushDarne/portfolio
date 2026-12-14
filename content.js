@@ -45,29 +45,14 @@ window.SITE = {
 
   projects: [
     {
-      name: "Plot",
-      description: "Booking, waitlists and door lists for climbing gyms. Replaced the shared spreadsheet that three gyms had been running for years.",
-      note: "The front desk stopped phoning me on Saturdays. That was the goal.",
-      stack: "TypeScript, Postgres",
-      year: "2025",
-      caseStudy: ""
+      name: "VeriFact AI",
+      description: "AI-powered fact-checking for claims, URLs, articles and screenshots. Built a RAG-based verification platform that analyses information, cross-checks trusted sources and explains what's true, false or uncertain.",
+      note: "Make verifying information easier than believing it blindly.",
+      stack: "TypeScript, Next.js, Tailwind CSS, Groq API,",
+      year: "2026",
     },
-    {
-      name: "Waybill",
-      description: "Load board and proof of delivery for a regional courier. Built to survive warehouse signal, so it queues every scan and syncs when it can.",
-      note: "",
-      stack: "React, Go, SQLite",
-      year: "2024",
-      caseStudy: ""
-    },
-    {
-      name: "Fieldnote",
-      description: "Offline site notes for a building surveyor. Photos, measurements and a finished report from a phone with no signal.",
-      note: "",
-      stack: "Svelte, IndexedDB",
-      year: "2023",
-      caseStudy: ""
-    }
+    
+    
   ],
 
   writeUps: {
