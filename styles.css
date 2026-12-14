@@ -392,14 +392,16 @@ a {
 }
 
 .hero-hi {
-  margin-top: 18px;
-  font-size: clamp(20px, 2.2vw, 28px);
-  line-height: 1.2;
-  color: var(--sec);
+  margin-top: 16px;
+  font-size: clamp(28px, 3.4vw, 42px);
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  font-weight: 700;
+  color: var(--text);
 }
 
 .hero-hi + h1 {
-  margin-top: 4px;
+  margin-top: 2px;
 }
 
 .hero-role {
