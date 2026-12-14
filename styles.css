@@ -408,7 +408,11 @@ a {
 }
 
 .hero-role + .lede {
-  margin-top: 18px;
+  margin-top: 10px;
+}
+
+.hero-role + .lede + .lede {
+  margin-top: 10px;
 }
 
 .hero-actions {
