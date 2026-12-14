@@ -11,6 +11,8 @@ A small multi-page portfolio. Plain HTML, CSS and a little JavaScript. No build 
 | About | `about.html` |
 | Write ups | `write-ups.html` |
 | Contact | `contact.html` |
+| Case studies | `case-plot.html`, `case-waybill.html`, `case-fieldnote.html` |
+| Individual write ups | `write-up-migration.html`, `write-up-spreadsheet.html`, `write-up-colors.html`, `write-up-partial-writes.html` |
 
 Every page shares the header, footer, theme and mobile menu. Section links are plain page links, not tabs.
 
@@ -31,6 +33,7 @@ Drop the folder on GitHub Pages, Netlify, Cloudflare Pages or Vercel and it work
 | Recent items, projects, write ups | `content.js` |
 | Email address, GitHub and LinkedIn | `content.js` |
 | Case study and write-up links | `content.js` (the `caseStudy` and `url` fields) |
+| Text on a case study or write-up page | `content.js`, that item's `sections` |
 | Name, headline, intro, availability | each page, `.hero` or `.page-head` |
 | About and stack | `about.html` |
 | Contact copy and first-message list | `contact.html` |
@@ -39,6 +42,8 @@ Drop the folder on GitHub Pages, Netlify, Cloudflare Pages or Vercel and it work
 `content.js` is the place to change placeholder content. Edit the object at the top, save, reload. Leave a URL as `""` while it is still a placeholder; filling it in turns the dead `#` link into a real one.
 
 The HTML also contains a copy of the recent list, the projects and the write ups so the site still reads without JavaScript. That copy is replaced from `content.js` on load, so ignore it and edit `content.js` instead.
+
+Each project and write up has its own page. "Case study" and the write-up titles link to those pages, and the recent list goes straight to the relevant one. Their text lives in `content.js` as `sections`: each section has a `heading` and a list of `paragraphs`. A page finds its content through its `slug` — the `data-detail="project:plot"` value in the HTML and `slug: "plot"` in `content.js` have to match. The detail pages load their body text with JavaScript and show a short notice if it is turned off.
 
 The three projects, the dates and the gym/courier/surveyor details are plausible placeholders. Replace them with real ones before publishing.
 
@@ -59,6 +64,8 @@ work.html        work
 about.html       about
 write-ups.html   writing index
 contact.html     contact
+case-*.html      three case study pages
+write-up-*.html  four individual write ups
 styles.css       tokens, layout, responsive rules
 content.js       placeholder copy and links (edit this)
 script.js        renders content.js, theme toggle, small-screen menu

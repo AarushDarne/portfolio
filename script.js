@@ -200,10 +200,73 @@
     });
   }
 
+  function findDetail(data, kind, slug) {
+    if (kind === 'project' && data.projects) {
+      return data.projects.filter(function (item) { return item.slug === slug; })[0] || null;
+    }
+    if (kind === 'writeup' && data.writeUps) {
+      if (data.writeUps.lead && data.writeUps.lead.slug === slug) return data.writeUps.lead;
+      var more = data.writeUps.more || [];
+      return more.filter(function (item) { return item.slug === slug; })[0] || null;
+    }
+    return null;
+  }
+
+  function renderDetail(data) {
+    var main = document.querySelector('main[data-detail]');
+    if (!main) return;
+
+    var parts = main.dataset.detail.split(':');
+    var item = findDetail(data, parts[0], parts[1]);
+    if (!item) return;
+
+    var isProject = parts[0] === 'project';
+
+    var meta = main.querySelector('[data-detail-meta]');
+    if (meta) {
+      meta.textContent = isProject
+        ? 'Case study — ' + item.year
+        : 'Write up — ' + item.date + ' · ' + item.readTime;
+    }
+
+    var title = main.querySelector('[data-detail-title]');
+    if (title) title.textContent = item.name || item.title;
+
+    var lede = main.querySelector('[data-detail-lede]');
+    if (lede && item.description) lede.textContent = item.description;
+
+    var facts = main.querySelector('[data-detail-facts]');
+    if (facts) {
+      facts.textContent = '';
+      var rows = isProject
+        ? [{ label: 'Stack', value: item.stack }, { label: 'Year', value: item.year }]
+        : [{ label: 'Published', value: item.date }, { label: 'Reading time', value: item.readTime }];
+      rows.forEach(function (row) {
+        var group = node('div');
+        group.appendChild(node('dt', null, row.label));
+        group.appendChild(node('dd', null, row.value));
+        facts.appendChild(group);
+      });
+    }
+
+    var body = main.querySelector('[data-detail-body]');
+    if (!body || !item.sections) return;
+    body.textContent = '';
+    item.sections.forEach(function (section) {
+      var block = node('section');
+      block.appendChild(node('h2', null, section.heading));
+      (section.paragraphs || []).forEach(function (text) {
+        block.appendChild(node('p', null, text));
+      });
+      body.appendChild(block);
+    });
+  }
+
   if (site) {
     if (site.recent) renderRecent(site.recent);
     if (site.projects) renderProjects(site.projects);
     if (site.writeUps) renderWriteUps(site.writeUps);
     renderContact(site);
+    renderDetail(site);
   }
 })();
