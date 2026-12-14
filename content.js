@@ -26,6 +26,76 @@ window.SITE = {
     x: "https://x.com/DarneAarush"
   },
 
+  certifications: [
+    {
+      name: "CS50's Introduction to Artificial Intelligence with Python",
+      issuer: "Harvard University",
+      issued: "Aug 2026",
+      credentialId: "438fe54e-0d61-42de-a328-98cb3151bbce",
+      url: "https://certificates.cs50.io/438fe54e-0d61-42de-a328-98cb3151bbce.pdf?size=letter",
+      pinned: true
+    },
+    {
+      name: "Artificial Intelligence Fundamentals",
+      issuer: "IBM",
+      issued: "Jul 2026",
+      credentialId: "184b10a7-489a-4aa2-8483-bd2a5b97936a",
+      url: "https://www.credly.com/badges/184b10a7-489a-4aa2-8483-bd2a5b97936a/public_url",
+      pinned: true
+    },
+    {
+      name: "Oracle Cloud Infrastructure Certified AI Foundations Associate",
+      issuer: "Oracle",
+      issued: "Jul 2026",
+      expires: "Jul 2028",
+      credentialId: "e88f0750-5e57-466c-96fc-dc156219a4fc",
+      url: "https://catalog-education.oracle.com/ords/certview/sharebadge?id=9FD77145A80C92600A758956774C65D28ECBCC1CCC4DEB1BE52F0616678AD4F4",
+      pinned: true
+    },
+    {
+      name: "Certified Ethical Hacker (CEH)",
+      issuer: "Cisco",
+      issued: "Aug 2026",
+      credentialId: "726cb229-556f-4bb0-90b3-b92ce4346e85",
+      url: "https://www.credly.com/badges/726cb229-556f-4bb0-90b3-b92ce4346e85/public_url"
+    },
+    {
+      name: "Data Science Essentials With Python",
+      issuer: "Cisco",
+      issued: "Aug 2026",
+      credentialId: "74413532-8a6c-48ce-a0dd-40220e4fb464",
+      url: "https://www.credly.com/badges/74413532-8a6c-48ce-a0dd-40220e4fb464/public_url"
+    },
+    {
+      name: "Claude Code in Action",
+      issuer: "Anthropic",
+      issued: "Jul 2026",
+      credentialId: "vyz2gajo6yso",
+      url: "http://verify.skilljar.com/c/vyz2gajo6yso"
+    },
+    {
+      name: "Introduction to Java",
+      issuer: "W3Schools",
+      issued: "Mar 2021",
+      credentialId: "",
+      url: ""
+    },
+    {
+      name: "Introduction to CSS",
+      issuer: "W3Schools",
+      issued: "Oct 2020",
+      credentialId: "",
+      url: ""
+    },
+    {
+      name: "Introduction to HTML",
+      issuer: "W3Schools",
+      issued: "May 2020",
+      credentialId: "",
+      url: ""
+    }
+  ],
+
   recent: [
     {
       kind: "Work",

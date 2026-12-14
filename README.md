@@ -6,9 +6,10 @@ A small multi-page portfolio. Plain HTML, CSS and a little JavaScript. No build 
 
 | Page | File |
 | --- | --- |
-| Home, with the project preview and recent work | `index.html` |
+| Home, with the code preview and recent work | `index.html` |
 | Work | `work.html` |
 | About | `about.html` |
+| Certifications | `certifications.html` |
 | Write-ups | `write-ups.html` |
 | Contact | `contact.html` |
 | Case study | `case-verifact.html` |
@@ -31,6 +32,7 @@ Drop the folder on GitHub Pages, Netlify, Cloudflare Pages or Vercel and it work
 | What | Where |
 | --- | --- |
 | Recent items, projects, write-ups | `content.js` |
+| Certifications | `content.js` (`certifications`) |
 | Email address, GitHub and LinkedIn | `content.js` |
 | Case study and write-up links | `content.js` (the `caseStudy` and `url` fields) |
 | Text on a case study or write-up page | `content.js`, that item's `sections` |
@@ -59,17 +61,18 @@ Light is beige paper with a soft clay orange accent, close to Claude's `#d97757`
 ## Files
 
 ```
-index.html       home
-work.html        work
-about.html       about
-write-ups.html   writing index
-contact.html     contact
-case-*.html      one case study page
-write-up-*.html  two individual write-ups
-styles.css       tokens, layout, responsive rules
-content.js       placeholder copy and links (edit this)
-script.js        renders content.js, theme toggle, small-screen menu
-fonts/           Cascadia Code variable woff2 + OFL license
+index.html            home
+work.html             work
+about.html            about
+certifications.html   certifications
+write-ups.html        writing index
+contact.html          contact
+case-*.html           one case study page
+write-up-*.html       two individual write-ups
+styles.css            tokens, layout, responsive rules
+content.js            placeholder copy and links (edit this)
+script.js             renders content.js, theme toggle, small-screen menu
+fonts/                Cascadia Code variable woff2 + OFL license
 ```
 
 Everything is set in Cascadia Code. The font is self-hosted (`fonts/cascadia-code-latin.woff2`, one variable file covering 200–700) under the SIL Open Font License, so there is no Google Fonts request and the site works offline. If the font fails to load, the stack falls back to Cascadia Mono, SF Mono, Menlo, Consolas and the system monospace.

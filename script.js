@@ -200,6 +200,53 @@
     });
   }
 
+  function parseIssued(value) {
+    if (!value) return 0;
+    var months = { Jan: 0, Feb: 1, Mar: 2, Apr: 3, May: 4, Jun: 5, Jul: 6, Aug: 7, Sep: 8, Oct: 9, Nov: 10, Dec: 11 };
+    var parts = String(value).split(' ');
+    var month = months[parts[0]];
+    var year = parseInt(parts[1], 10);
+    if (month === undefined || !year) return 0;
+    return year * 100 + month;
+  }
+
+  function renderCertifications(data) {
+    var list = document.querySelector('[data-certifications]');
+    if (!list || !data) return;
+    list.textContent = '';
+    var items = data.slice().sort(function (a, b) {
+      var ap = a.pinned ? 1 : 0;
+      var bp = b.pinned ? 1 : 0;
+      if (ap !== bp) return bp - ap;
+      return parseIssued(b.issued || b.year) - parseIssued(a.issued || a.year);
+    });
+    items.forEach(function (item) {
+      var row = node('li', 'cert-item' + (item.pinned ? ' is-pinned' : ''));
+      var main = node('div', 'cert-main');
+
+      var title = node('p', 'cert-name');
+      title.textContent = item.name;
+
+      main.appendChild(title);
+
+      var metaParts = [item.issuer];
+      if (item.credentialId) metaParts.push('Credential ID: ' + item.credentialId);
+      main.appendChild(node('p', 'cert-issuer', metaParts.join(' · ')));
+
+      row.appendChild(main);
+
+      var date = item.issued || item.year || '';
+      if (item.expires) date += ' · Expires ' + item.expires;
+      var side = node('div', 'cert-side');
+      side.appendChild(node('span', 'cert-year', date));
+      if (item.url) {
+        side.appendChild(anchor(item.url, 'View certificate ↗', 'cert-link', 'certification URL'));
+      }
+      row.appendChild(side);
+      list.appendChild(row);
+    });
+  }
+
   function findDetail(data, kind, slug) {
     if (kind === 'project' && data.projects) {
       return data.projects.filter(function (item) { return item.slug === slug; })[0] || null;
@@ -266,6 +313,7 @@
     if (site.recent) renderRecent(site.recent);
     if (site.projects) renderProjects(site.projects);
     if (site.writeUps) renderWriteUps(site.writeUps);
+    if (site.certifications) renderCertifications(site.certifications);
     renderContact(site);
     renderDetail(site);
   }
