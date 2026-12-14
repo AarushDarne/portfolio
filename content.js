@@ -18,121 +18,63 @@
    ------------------------------------------------------------------- */
 
 window.SITE = {
-  email: "hello@aarush.dev",
+  email: "aarushdarne@aol.com",
 
   socials: {
-    github: "",
-    linkedin: ""
+    github: "https://github.com/AarushDarne",
+    linkedin: "https://www.linkedin.com/in/aarushdarne/",
+    x: "https://x.com/DarneAarush"
   },
 
   recent: [
     {
-      kind: "Write up",
-      title: "The migration that took three weekends",
-      meta: "Nov 2026",
-      href: "write-up-migration.html"
-    },
-    {
-      kind: "Write up",
-      title: "A spreadsheet beat my first build for a year",
-      meta: "Aug 2026",
-      href: "write-up-spreadsheet.html"
-    },
-    {
       kind: "Work",
-      title: "Plot, booking and rosters for three climbing gyms",
-      meta: "2025",
-      href: "case-plot.html"
+      title: "VeriFact AI: fact-checking with evidence and transparent reasoning",
+      meta: "2026",
+      href: "case-verifact.html"
+    },
+    {
+      kind: "Write-up",
+      title: "Why I'm building VeriFact AI?",
+      meta: "2026",
+      href: "write-up-building-verifact.html"
+    },
+    {
+      kind: "Write-up",
+      title: "How I got into coding?",
+      meta: "2020",
+      href: "write-up-how-i-started.html"
     }
   ],
 
   projects: [
     {
-      slug: "plot",
-      name: "Plot",
-      description: "Booking, waitlists and door lists for climbing gyms. Replaced the shared spreadsheet that three gyms had been running for years.",
-      note: "The front desk stopped phoning me on Saturdays. That was the goal.",
-      stack: "TypeScript, Postgres",
-      year: "2025",
-      caseStudy: "case-plot.html",
+      slug: "verifact-ai",
+      name: "VeriFact AI",
+      description: "An AI-powered fact-checking platform that verifies claims, URLs, and articles. It retrieves evidence from public sources and returns a verdict with a confidence score, citations, and an explanation.",
+      note: "Pre-launch prototype. Live verification is undergoing further testing, benchmarking, and refinement.",
+      stack: "Next.js, React, TypeScript, RAG, and Groq",
+      year: "2026",
+      caseStudy: "case-verifact.html",
       sections: [
         {
-          heading: "What was broken",
+          heading: "The problem",
           paragraphs: [
-            "Three gyms kept bookings in one shared spreadsheet. Every cancellation was a row somebody had to delete by hand, and the waitlist lived in a second tab that went stale by lunch.",
-            "Nobody wanted a new system. They wanted the spreadsheet to stop being the system."
+            "Assessing the credibility of online information often means manually searching multiple sources and comparing conflicting claims. It is slow, and it is easy to miss the contradiction that matters."
           ]
         },
         {
-          heading: "What I built",
+          heading: "How it works",
           paragraphs: [
-            "A booking flow with a real waitlist, door lists that print in the order the desk needs, and a member view that works on a phone in a lobby with weak signal.",
-            "I kept the import from the old sheet, so the first week was a migration rather than a big-bang switch."
+            "VeriFact AI accepts a claim, a URL, or a full article. It retrieves relevant information from public sources, evaluates supporting and contradicting evidence, then presents a structured result.",
+            "The workflow uses Retrieval-Augmented Generation (RAG), combining source retrieval with AI-assisted evidence analysis rather than relying on a model answer alone."
           ]
         },
         {
-          heading: "What changed",
+          heading: "What it shows",
           paragraphs: [
-            "The Saturday phone calls stopped. The desk opens the door list once and it is right. The gyms still export a CSV whenever they want, because spreadsheets are good at some things."
-          ]
-        }
-      ]
-    },
-    {
-      slug: "waybill",
-      name: "Waybill",
-      description: "Load board and proof of delivery for a regional courier. Built to survive warehouse signal, so it queues every scan and syncs when it can.",
-      note: "",
-      stack: "React, Go, SQLite",
-      year: "2024",
-      caseStudy: "case-waybill.html",
-      sections: [
-        {
-          heading: "What was broken",
-          paragraphs: [
-            "Proof of delivery was a paper form that spent two days in a van before anyone could invoice it. The office reconciled by phone, and the driver kept a second list in a notebook."
-          ]
-        },
-        {
-          heading: "What I built",
-          paragraphs: [
-            "A scan-first app that saves every action locally and syncs when the van gets signal. Conflicts are resolved per load, not per device, so the office sees one history.",
-            "The interface is deliberately dull: large buttons, no modal chains, and no dependency on a perfect connection."
-          ]
-        },
-        {
-          heading: "What changed",
-          paragraphs: [
-            "Invoicing moved from Tuesday to the same evening. The warehouse stopped keeping a paper backup, and the notebook stayed in the van out of habit."
-          ]
-        }
-      ]
-    },
-    {
-      slug: "fieldnote",
-      name: "Fieldnote",
-      description: "Offline site notes for a building surveyor. Photos, measurements and a finished report from a phone with no signal.",
-      note: "",
-      stack: "Svelte, IndexedDB",
-      year: "2023",
-      caseStudy: "case-fieldnote.html",
-      sections: [
-        {
-          heading: "What was broken",
-          paragraphs: [
-            "A surveyor took photos and measurements on site, then retyped them at night. Half the retyping was fixing numbers that were already written down correctly."
-          ]
-        },
-        {
-          heading: "What I built",
-          paragraphs: [
-            "An offline notebook where a photo, a dimension and a voice note attach to the same record. The report exports as a clean document from the phone before it leaves the site."
-          ]
-        },
-        {
-          heading: "What changed",
-          paragraphs: [
-            "The report goes out the same day. The retyping is gone, and the photos arrive in the order they were taken."
+            "Each check returns a verdict — Supported, Contradicted, or Inconclusive — along with a confidence score, source citations, a reasoning explanation, and contradiction detection.",
+            "The website is a pre-launch preview. Live verification is in development and is being tested and refined before a full launch."
           ]
         }
       ]
@@ -141,124 +83,71 @@ window.SITE = {
 
   writeUps: {
     lead: {
-      slug: "migration",
-      date: "Nov 2026",
-      readTime: "8 min read",
-      title: "The migration that took three weekends",
-      description: "The plan was right. The execution still cost a month of Saturdays, and two of them were my own fault. A Postgres migration that should have been a one-way door, and the three things I would do in a different order next time.",
-      url: "write-up-migration.html",
+      slug: "building-verifact",
+      date: "2026",
+      readTime: "5 min read",
+      title: "Why I'm building VeriFact AI?",
+      description: "VeriFact AI started with a simple idea: why should checking whether something is true require so much manual effort?",
+      url: "write-up-building-verifact.html",
       sections: [
         {
-          heading: "The plan",
+          heading: "Where it started",
           paragraphs: [
-            "We wrote the migration on a whiteboard and it looked simple: copy the old tables, run both writes for a week, switch the read path, delete the old code. Three weekends, with a rollback at every step.",
-            "The plan was right. That is the annoying part. What I underestimated was how much of the app had learned to live with the old shape of the data."
+            "VeriFact AI started with a simple idea: why should checking whether something is true require so much manual effort?",
+            "I began working on it in February 2026, building everything from the initial interface to the verification system. What started as an idea gradually turned into an AI-powered fact-checking platform that can analyse claims, URLs, and articles."
           ]
         },
         {
-          heading: "Where it went wrong",
+          heading: "What it does",
           paragraphs: [
-            "Two exports used a timestamp with no timezone. Everything looked fine in the office and an hour off in the gym's booking calendar. I fixed the data before I fixed the exporter, so the same bug came back the next night.",
-            "The other mistake was mine alone: I let the dual-write period run for a week without checking a diff. By the time I did, there were eleven records that existed in one database only."
+            "The project uses Retrieval-Augmented Generation (RAG) to retrieve information from public sources and analyse supporting and contradicting evidence.",
+            "The goal is not just to give someone a True or False answer, but to show them why, where the information came from, and how confident the system is."
           ]
         },
         {
-          heading: "What I would change",
+          heading: "The slow parts",
           paragraphs: [
-            "Write the diff check before the dual write. Run the old and new exports side by side on real data from day one. And treat timezone as a schema decision, not a formatting detail.",
-            "The migration is done now. Nobody notices it, which is the compliment these things get."
+            "Building it hasn't exactly been straightforward. My old, slow laptop made development considerably more time-consuming. The interface took around four months, followed by approximately six months of work on live verification.",
+            "There's still benchmarking, testing, and polishing left before launch."
+          ]
+        },
+        {
+          heading: "The point",
+          paragraphs: [
+            "Don't just tell people what's true. Show them the evidence so they can understand it themselves."
           ]
         }
       ]
     },
     more: [
       {
-        slug: "spreadsheet",
-        date: "Aug 2026",
-        datetime: "2026-08",
-        readTime: "6 min read",
-        title: "A spreadsheet beat my first build for a year",
-        description: "What the gym kept doing that my app made hard, and what I copied back from the spreadsheet.",
-        url: "write-up-spreadsheet.html",
+        slug: "how-i-started",
+        date: "2020",
+        datetime: "2020-01",
+        readTime: "4 min read",
+        title: "How I got into coding?",
+        description: "I started breaking things around 2020, learned to fix them, and somehow never stopped.",
+        url: "write-up-how-i-started.html",
         sections: [
           {
-            heading: "What the sheet did well",
+            heading: "Before the AI tools",
             paragraphs: [
-              "You could sort it, print it, hand it to a colleague and get it back with edits. None of that was in my first version, and all of it mattered on a Saturday morning.",
-              "I had built the tidy model. The gym had built the workflow."
+              "I started experimenting with software development around January 2020, before COVID. Back then, everything was hands-on. I'd write code, break things, debug them, and spend hours figuring out why something wasn't working.",
+              "Most of my learning came from experimenting and trying things myself."
             ]
           },
           {
-            heading: "What I copied back",
+            heading: "Then ChatGPT showed up",
             paragraphs: [
-              "A printable door list, bulk edits for a whole class, and an undo that goes further than one action. Each one felt like a small admission and each one got used immediately."
+              "When ChatGPT arrived in 2022, it changed how I approached development. I remember spending almost a month trying to fix a particular bug, only to get it resolved with AI assistance in about an hour.",
+              "Since then, I've learned to combine my own understanding with AI tools rather than relying entirely on either."
             ]
           },
           {
-            heading: "The part I got wrong",
+            heading: "Back to the keyboard",
             paragraphs: [
-              "I treated the spreadsheet as the thing to replace. It was really the specification, written by the people who had to live with the result."
-            ]
-          }
-        ]
-      },
-      {
-        slug: "colors",
-        date: "Apr 2026",
-        datetime: "2026-04",
-        readTime: "5 min read",
-        title: "Three colors is a design system",
-        description: "Small teams need rules they can remember, not a token file with two hundred entries.",
-        url: "write-up-colors.html",
-        sections: [
-          {
-            heading: "Three colors, one rule",
-            paragraphs: [
-              "Paper, ink and one accent. If a fourth color turns up, it has to explain what the other three cannot. Most of the time it cannot.",
-              "A rule you can remember gets followed. A token file with two hundred entries gets forked."
-            ]
-          },
-          {
-            heading: "What stopped working",
-            paragraphs: [
-              "The accent only appears on actions and the current page. Once it is decoration as well, it stops meaning anything, and the interface needs a fourth color to shout."
-            ]
-          },
-          {
-            heading: "Keep it small",
-            paragraphs: [
-              "This is not a statement about taste. It is a way to keep a small site consistent when the person editing it is tired."
-            ]
-          }
-        ]
-      },
-      {
-        slug: "partial-writes",
-        date: "Jan 2026",
-        datetime: "2026-01",
-        readTime: "7 min read",
-        title: "Partial writes on a warehouse floor",
-        description: "Why Waybill queues every scan, and what it took to make sync behave for one courier.",
-        url: "write-up-partial-writes.html",
-        sections: [
-          {
-            heading: "The failure we designed for",
-            paragraphs: [
-              "A scan that does not reach the server is not a failed delivery. It is a delivery the server has not heard about yet. That distinction drove the whole design.",
-              "We assumed every device would lose signal at the worst moment, usually halfway through a load."
-            ]
-          },
-          {
-            heading: "Queue everything",
-            paragraphs: [
-              "Every scan goes to a local queue first and syncs in order when the connection returns. The office sees one history per load, with the device that made each change attached.",
-              "Conflicts are rare because the work is ordered. When they happen, the warehouse record wins and the driver gets a note rather than a silent overwrite."
-            ]
-          },
-          {
-            heading: "Sync is a feature",
-            paragraphs: [
-              "The status line in the app says what is waiting to sync. Drivers watch it. It is the most-used feature we never planned."
+              "In 2025, I started getting back into writing more code myself as the projects I wanted to build became more complex.",
+              "I'm still learning, experimenting, and building things simply because I enjoy figuring out how they work."
             ]
           }
         ]

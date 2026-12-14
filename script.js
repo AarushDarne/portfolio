@@ -226,7 +226,7 @@
     if (meta) {
       meta.textContent = isProject
         ? 'Case study — ' + item.year
-        : 'Write up — ' + item.date + ' · ' + item.readTime;
+        : 'Write-up — ' + item.date + ' · ' + item.readTime;
     }
 
     var title = main.querySelector('[data-detail-title]');
