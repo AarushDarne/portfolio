@@ -391,12 +391,24 @@ a {
   letter-spacing: -0.02em;
 }
 
+.hero-role {
+  margin-top: 14px;
+  max-width: 44ch;
+  color: var(--sec);
+  font-size: 16px;
+  line-height: 1.6;
+}
+
 .lede {
   margin-top: 16px;
   max-width: 44ch;
   color: var(--sec);
   font-size: 15.5px;
   line-height: 1.6;
+}
+
+.hero-role + .lede {
+  margin-top: 18px;
 }
 
 .hero-actions {
