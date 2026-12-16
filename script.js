@@ -259,6 +259,30 @@
     return null;
   }
 
+  function appendTextWithLinks(parent, text) {
+    var urlRe = /(https?://[^s]+)/g;
+    var last = 0;
+    var match;
+    while ((match = urlRe.exec(text)) !== null) {
+      if (match.index > last) parent.appendChild(document.createTextNode(text.slice(last, match.index)));
+      var url = match[1];
+      var trailing = '';
+      while (/[),.]$/.test(url)) {
+        trailing = url.slice(-1) + trailing;
+        url = url.slice(0, -1);
+      }
+      var a = node('a', null, url);
+      a.href = url;
+      a.target = '_blank';
+      a.rel = 'noopener noreferrer';
+      parent.appendChild(a);
+      if (trailing) parent.appendChild(document.createTextNode(trailing));
+      last = match.index + match[1].length;
+    }
+    if (last < text.length) parent.appendChild(document.createTextNode(text.slice(last)));
+    if (!parent.childNodes.length) parent.textContent = text;
+  }
+
   function renderDetail(data) {
     var main = document.querySelector('main[data-detail]');
     if (!main) return;
@@ -303,7 +327,9 @@
       var block = node('section');
       if (section.heading) block.appendChild(node('h2', null, section.heading));
       (section.paragraphs || []).forEach(function (text) {
-        block.appendChild(node('p', null, text));
+        var p = node('p');
+        appendTextWithLinks(p, text);
+        block.appendChild(p);
       });
       body.appendChild(block);
     });
