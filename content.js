@@ -369,6 +369,104 @@ window.SITE = {
             ]
           }
         ]
+      },
+      {
+        slug: "school-library",
+        date: "2024",
+        datetime: "2024-01",
+        readTime: "5 min read",
+        title: "A School Library Management System We Started in 2024 (And Never Touched Again)",
+        description: "Not every project becomes a success story. Some just become memories in your development journey.",
+        url: "write-up-school-library.html",
+        sections: [
+          {
+            heading: "Where it started",
+            paragraphs: [
+              "Back in 2024, my friend Agastya Malunjkar and I decided to build something for our own school.",
+              "At the time, our school's library was moving towards digital management. Traditional Excel spreadsheets were being used for record-keeping, and we thought there was an opportunity to make the process more organised with dedicated software.",
+              "Instead of relying on spreadsheets for everything, why not build an actual library management system for our school?",
+              "That was where the idea started."
+            ]
+          },
+          {
+            heading: "The idea",
+            paragraphs: [
+              "We wanted to create a desktop application specifically for our school's library.",
+              "The goal was to make everyday library operations easier by bringing book records, student information, donations, and issue/return records into one place.",
+              "We also wanted it to work completely offline, without depending on an internet connection or cloud services.",
+              "It wasn't meant to be some massive software product. We just wanted to build something practical that could help our school's library move beyond traditional Excel-based record-keeping."
+            ]
+          },
+          {
+            heading: "What we wanted to build",
+            paragraphs: [
+              "We had quite a few features in mind:",
+              "- Book Management: Register books with their titles, authors, ISBNs, and other details.",
+              "- Barcode Generation: Generate unique barcodes for books to make identification easier.",
+              "- Barcode Scanning: Scan books during issue and return operations.",
+              "- Student Management: Maintain student records using their name, standard, division, and roll number.",
+              "- Donation Records: Keep track of books donated to the library and their contributors.",
+              "- Issue and Return System: Record which student borrowed a book, when it was issued, and when it was returned.",
+              "- Offline Database: Store everything locally without requiring an internet connection.",
+              "We wanted to keep it simple and relevant to our school. No unnecessary student contact information or complicated registration processes, just the details needed to manage the library."
+            ]
+          },
+          {
+            heading: "The technology behind it",
+            paragraphs: [
+              "We worked with Python for the application logic, Tkinter for the desktop interface, and SQLite for local database management.",
+              "For barcode generation, we used the python-barcode library, with Pillow for image output.",
+              "The stack was relatively lightweight, which suited our original idea of building an offline desktop application."
+            ]
+          },
+          {
+            heading: "Things didn't go as planned",
+            paragraphs: [
+              "Well, the idea sounded better than the actual implementation.",
+              "As development progressed, we realised that putting together individual features wasn't the same as building a complete, usable application.",
+              "The interface was much simpler than what we had originally imagined. Some functionality needed more work, and getting the different components to communicate properly was a bigger task than expected.",
+              "Barcode generation introduced additional dependencies, while scanning required its own implementation.",
+              "There was also the challenge of making sure student records, book availability, and issue/return transactions worked together correctly.",
+              "Eventually, the gap between what we had imagined and what we had actually built became pretty clear.",
+              "It wasn't the library management software we had envisioned for our school."
+            ]
+          },
+          {
+            heading: "Working together",
+            paragraphs: [
+              "This was one of our collaborative experiments.",
+              "I worked on the project alongside my friend, Agastya. We shared the idea of building something practical for our school's library and explored different ways to bring it to life.",
+              "You can check out his portfolio and other work here:",
+              "Agastya Malunjkar: https://agm024-portfolio.vercel.app/"
+            ]
+          },
+          {
+            heading: "Special thanks",
+            paragraphs: [
+              "A special mention to Aadvik Pandey.",
+              "The inspiration behind taking the initiative to build something for our school came from him. Even after graduating from our school, he continued to inspire us to create something useful for the school community.",
+              "One of his projects, Varta, is a school communication platform designed to make announcements more organised and relevant. Instead of relying on multiple WhatsApp groups, Varta allows teachers to send announcements to specific audiences based on parameters such as standards and roles. It also includes features like passwordless OTP login, real-time updates, rich media support, and multi-parameter search.",
+              "The idea behind Varta is to solve a real problem in the school environment through software. Seeing initiatives like this encouraged us to think about what we could build for our own school.",
+              "For us, that meant looking at the library and its transition from traditional Excel-based records towards digital management.",
+              "Although our project didn't turn out exactly as we had planned, the inspiration behind starting it remains an important part of its story.",
+              "Thank you, Aadvik, for inspiring us to take this initiative.",
+              "You can find him and explore his work here: https://aadvikpandey.com/"
+            ]
+          },
+          {
+            heading: "Looking back",
+            paragraphs: [
+              "It's funny looking back at projects like this.",
+              "At the time, we had an idea, opened our editors, started writing code, and tried to solve a real problem in our school.",
+              "We didn't have everything figured out, and the final result certainly wasn't what we had pictured. We didn't end up with a finished system that replaced the library's existing workflow.",
+              "But I don't think every project needs to turn into a finished product.",
+              "Some projects teach you how to approach problems. Others teach you what not to do next time. And some simply remind you how much you've grown since you first started writing code.",
+              "This library management system was one of those projects. It started with a simple thought: our school's library was going digital, so why not try building the software for it ourselves?",
+              "Started in 2024. Built together. Left behind in 2025. Never revisited since.",
+              "And that's its story."
+            ]
+          }
+        ]
       }
     ]
   }
