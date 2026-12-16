@@ -259,8 +259,8 @@
     return null;
   }
 
-  function appendTextWithLinks(parent, text) {
-    var urlRe = /(https?://[^s]+)/g;
+  function appendInline(parent, text) {
+    var urlRe = /(https?:\/\/[^\s]+)/g;
     var last = 0;
     var match;
     while ((match = urlRe.exec(text)) !== null) {
@@ -271,7 +271,8 @@
         trailing = url.slice(-1) + trailing;
         url = url.slice(0, -1);
       }
-      var a = node('a', null, url);
+      var label = url.replace(/^https?:\/\//, '').replace(/\/$/, '');
+      var a = node('a', null, label);
       a.href = url;
       a.target = '_blank';
       a.rel = 'noopener noreferrer';
@@ -281,6 +282,20 @@
     }
     if (last < text.length) parent.appendChild(document.createTextNode(text.slice(last)));
     if (!parent.childNodes.length) parent.textContent = text;
+  }
+
+  function appendTextWithLinks(parent, text) {
+    var boldRe = /\*\*(.+?)\*\*/g;
+    var last = 0;
+    var match;
+    while ((match = boldRe.exec(text)) !== null) {
+      if (match.index > last) appendInline(parent, text.slice(last, match.index));
+      var strong = node('strong', null, match[1]);
+      parent.appendChild(strong);
+      last = match.index + match[0].length;
+    }
+    if (last < text.length) appendInline(parent, text.slice(last));
+    if (!parent.childNodes.length) appendInline(parent, text);
   }
 
   function renderDetail(data) {

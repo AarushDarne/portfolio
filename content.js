@@ -153,187 +153,6 @@ window.SITE = {
 
   writeUps: {
     lead: {
-        slug: "how-i-started",
-        date: "2020",
-        datetime: "2020-01",
-        readTime: "6 min read",
-        title: "How I got into coding?",
-        description: "I started breaking things around 2020, learned to fix them, and somehow never stopped.",
-        url: "write-up-how-i-started.html",
-        sections: [
-          {
-            heading: "Where it started",
-            paragraphs: [
-              "I didn't start coding because I wanted to become a software engineer. I started because I wanted to understand how things worked.",
-              "My journey with software development started around January 2020, before COVID changed almost everything.",
-              "Back then, I didn't have a roadmap, a mentor, or a clear idea of what I was doing. I was just curious. I wanted to build things, understand how software worked, and figure out how a few lines of code could turn into something people could actually use.",
-              "Most of my learning happened through experimentation. I'd write code, break things, search for solutions, try again, and sometimes spend hours debugging something that turned out to be a tiny mistake. There wasn't always someone to ask for help. Quite often, the only way forward was to figure it out myself.",
-              "And honestly, I enjoyed that process."
-            ]
-          },
-          {
-            heading: "When everything changed",
-            paragraphs: [
-              "For a long time, development meant writing almost everything manually. If something broke, I'd sit there trying to understand why. Sometimes a problem that should have taken minutes would consume days.",
-              "Then, in 2022, I started experimenting with ChatGPT.",
-              "I remember being stuck on a major bug for almost a month. I had tried different approaches, gone through the code repeatedly, and still couldn't figure it out. ChatGPT helped me solve it in roughly an hour.",
-              "That was a turning point.",
-              "It wasn't just about fixing a bug. It made me reconsider how software could be built.",
-              "I started spending more time understanding code, exploring architectures, experimenting with AI tools, and figuring out how to use them to move faster. My approach to development changed quite a bit.",
-              "But I also learned something important: generating code is one thing; understanding what you're building is another."
-            ]
-          },
-          {
-            heading: "Learning by building",
-            paragraphs: [
-              "I never really followed a conventional learning path.",
-              "Over the years, I explored different programming languages, frameworks, technologies, and approaches. Some experiments went nowhere. Some projects taught me more than any tutorial could.",
-              "I also spent time working on projects for others, learning how to approach real requirements rather than just building things because they looked interesting.",
-              "Not everything worked out. Some ideas stayed unfinished, some implementations didn't scale, and some decisions had to be reconsidered.",
-              "But every project left me with something new to learn."
-            ]
-          },
-          {
-            heading: "Coming back to the fundamentals",
-            paragraphs: [
-              "By 2025, I found myself returning to something I had gradually moved away from: writing code more hands-on.",
-              "AI tools had become incredibly useful, but I was also beginning to notice their limitations, especially when projects became larger and more complex.",
-              "I wanted to understand more of what was happening underneath the abstractions. I wanted to be able to build, debug, and make architectural decisions without depending entirely on generated solutions.",
-              "So I started getting closer to the code again.",
-              "I don't think AI and traditional development have to compete with each other. I see them as different parts of the same process. AI can accelerate development, but engineering still requires understanding, judgment, and responsibility.",
-              "That balance is something I'm still figuring out."
-            ]
-          },
-          {
-            heading: "What I have learned along the way",
-            paragraphs: [
-              "Looking back, I don't think the most important thing I've learned is a programming language, framework, or particular technology.",
-              "It's how to approach problems.",
-              "I've learned that:",
-              "- You don't need to understand everything before you start building.",
-              "- Tutorials can teach you syntax, but projects teach you engineering.",
-              "- Debugging is not wasted time; it's part of understanding a system.",
-              "- AI can make you faster, but it cannot replace your responsibility to understand what you build.",
-              "- Not every project needs to become a startup, and not every experiment needs to succeed.",
-              "- Sometimes the most valuable thing you gain from a project is knowing what not to do next time.",
-              "I've also learned to be comfortable with not knowing something. Technology changes constantly, and pretending to know everything is probably one of the worst approaches a developer can take."
-            ]
-          },
-          {
-            heading: "What's next?",
-            paragraphs: [
-              "I'm still learning, still experimenting, and still building.",
-              "I have interests beyond conventional web development, particularly artificial intelligence, foundation models, agentic systems, and Apple's software ecosystem. I want to explore how much further software engineering can go and what becomes possible when we combine strong engineering fundamentals with newer technologies.",
-              "There are ideas I haven't talked much about yet, and projects that are still in their early stages.",
-              "I don't know exactly where this journey will take me. I do know that I want to keep building things that are useful, understand the technology behind them, and challenge myself with problems that don't have obvious solutions.",
-              "If there's one thing that has stayed consistent since January 2020, it's curiosity.",
-              "I started by trying to understand how a few lines of code worked.",
-              "I'm still trying to understand how things work. Just at a much bigger scale now.",
-              "And I think that's the best part of this journey: I'm nowhere near finished."
-            ]
-          }
-        ]
-      },
-    more: [
-      {
-        slug: "school-library",
-        date: "2025",
-        datetime: "2025-01",
-        readTime: "5 min read",
-        title: "A School Library Management System We Started in 2024 (And Never Touched Again)",
-        description: "Not every project becomes a success story. Some just become memories in your development journey.",
-        url: "write-up-school-library.html",
-        sections: [
-          {
-            heading: "Where it started",
-            paragraphs: [
-              "Back in 2024, my friend Agastya Malunjkar and I decided to build something for our own school.",
-              "At the time, our school's library was moving towards digital management. Traditional Excel spreadsheets were being used for record-keeping, and we thought there was an opportunity to make the process more organised with dedicated software.",
-              "Instead of relying on spreadsheets for everything, why not build an actual library management system for our school?",
-              "That was where the idea started."
-            ]
-          },
-          {
-            heading: "The idea",
-            paragraphs: [
-              "We wanted to create a desktop application specifically for our school's library.",
-              "The goal was to make everyday library operations easier by bringing book records, student information, donations, and issue/return records into one place.",
-              "We also wanted it to work completely offline, without depending on an internet connection or cloud services.",
-              "It wasn't meant to be some massive software product. We just wanted to build something practical that could help our school's library move beyond traditional Excel-based record-keeping."
-            ]
-          },
-          {
-            heading: "What we wanted to build",
-            paragraphs: [
-              "We had quite a few features in mind:",
-              "- Book Management: Register books with their titles, authors, ISBNs, and other details.",
-              "- Barcode Generation: Generate unique barcodes for books to make identification easier.",
-              "- Barcode Scanning: Scan books during issue and return operations.",
-              "- Student Management: Maintain student records using their name, standard, division, and roll number.",
-              "- Donation Records: Keep track of books donated to the library and their contributors.",
-              "- Issue and Return System: Record which student borrowed a book, when it was issued, and when it was returned.",
-              "- Offline Database: Store everything locally without requiring an internet connection.",
-              "We wanted to keep it simple and relevant to our school. No unnecessary student contact information or complicated registration processes, just the details needed to manage the library."
-            ]
-          },
-          {
-            heading: "The technology behind it",
-            paragraphs: [
-              "We worked with Python for the application logic, Tkinter for the desktop interface, and SQLite for local database management.",
-              "For barcode generation, we used the python-barcode library, with Pillow for image output.",
-              "The stack was relatively lightweight, which suited our original idea of building an offline desktop application."
-            ]
-          },
-          {
-            heading: "Things didn't go as planned",
-            paragraphs: [
-              "Well, the idea sounded better than the actual implementation.",
-              "As development progressed, we realised that putting together individual features wasn't the same as building a complete, usable application.",
-              "The interface was much simpler than what we had originally imagined. Some functionality needed more work, and getting the different components to communicate properly was a bigger task than expected.",
-              "Barcode generation introduced additional dependencies, while scanning required its own implementation.",
-              "There was also the challenge of making sure student records, book availability, and issue/return transactions worked together correctly.",
-              "Eventually, the gap between what we had imagined and what we had actually built became pretty clear.",
-              "It wasn't the library management software we had envisioned for our school."
-            ]
-          },
-          {
-            heading: "Working together",
-            paragraphs: [
-              "This was one of our collaborative experiments.",
-              "I worked on the project alongside my friend, Agastya. We shared the idea of building something practical for our school's library and explored different ways to bring it to life.",
-              "You can check out his portfolio and other work here:",
-              "Agastya Malunjkar: https://agm024-portfolio.vercel.app/"
-            ]
-          },
-          {
-            heading: "Special thanks",
-            paragraphs: [
-              "A special mention to Aadvik Pandey.",
-              "The inspiration behind taking the initiative to build something for our school came from him. Even after graduating from our school, he continued to inspire us to create something useful for the school community.",
-              "One of his projects, Varta, is a school communication platform designed to make announcements more organised and relevant. Instead of relying on multiple WhatsApp groups, Varta allows teachers to send announcements to specific audiences based on parameters such as standards and roles. It also includes features like passwordless OTP login, real-time updates, rich media support, and multi-parameter search.",
-              "The idea behind Varta is to solve a real problem in the school environment through software. Seeing initiatives like this encouraged us to think about what we could build for our own school.",
-              "For us, that meant looking at the library and its transition from traditional Excel-based records towards digital management.",
-              "Although our project didn't turn out exactly as we had planned, the inspiration behind starting it remains an important part of its story.",
-              "Thank you, Aadvik, for inspiring us to take this initiative.",
-              "You can find him and explore his work here: https://aadvikpandey.com/"
-            ]
-          },
-          {
-            heading: "Looking back",
-            paragraphs: [
-              "It's funny looking back at projects like this.",
-              "At the time, we had an idea, opened our editors, started writing code, and tried to solve a real problem in our school.",
-              "We didn't have everything figured out, and the final result certainly wasn't what we had pictured. We didn't end up with a finished system that replaced the library's existing workflow.",
-              "But I don't think every project needs to turn into a finished product.",
-              "Some projects teach you how to approach problems. Others teach you what not to do next time. And some simply remind you how much you've grown since you first started writing code.",
-              "This library management system was one of those projects. It started with a simple thought: our school's library was going digital, so why not try building the software for it ourselves?",
-              "Started in 2024. Built together. Left behind in 2025. Never revisited since.",
-              "And that's its story."
-            ]
-          }
-        ]
-      },
-      {
       slug: "building-verifact",
       date: "2026",
       readTime: "8 min read",
@@ -467,7 +286,188 @@ window.SITE = {
           ]
         }
       ]
-    }
+    },
+    more: [
+      {
+        slug: "school-library",
+        date: "2025",
+        datetime: "2025-01",
+        readTime: "5 min read",
+        title: "The school library system which we never finished!",
+        description: "Not every project becomes a success story. Some just become memories in your development journey.",
+        url: "write-up-school-library.html",
+        sections: [
+          {
+            heading: "Where it started",
+            paragraphs: [
+              "Back in 2024, my friend Agastya and I decided to build something for our own school.",
+              "At the time, our school's library was moving towards digital management. Traditional Excel spreadsheets were being used for record-keeping, and we thought there was an opportunity to make the process more organised with dedicated software.",
+              "Instead of relying on spreadsheets for everything, why not build an actual library management system for our school?",
+              "That was where the idea started."
+            ]
+          },
+          {
+            heading: "The idea",
+            paragraphs: [
+              "We wanted to create a desktop application specifically for our school's library.",
+              "The goal was to make everyday library operations easier by bringing book records, student information, donations, and issue/return records into one place.",
+              "We also wanted it to work completely offline, without depending on an internet connection or cloud services.",
+              "It wasn't meant to be some massive software product. We just wanted to build something practical that could help our school's library move beyond traditional Excel-based record-keeping."
+            ]
+          },
+          {
+            heading: "What we wanted to build",
+            paragraphs: [
+              "We had quite a few features in mind:",
+              "- Book Management: Register books with their titles, authors, ISBNs, and other details.",
+              "- Barcode Generation: Generate unique barcodes for books to make identification easier.",
+              "- Barcode Scanning: Scan books during issue and return operations.",
+              "- Student Management: Maintain student records using their name, standard, division, and roll number.",
+              "- Donation Records: Keep track of books donated to the library and their contributors.",
+              "- Issue and Return System: Record which student borrowed a book, when it was issued, and when it was returned.",
+              "- Offline Database: Store everything locally without requiring an internet connection.",
+              "We wanted to keep it simple and relevant to our school. No unnecessary student contact information or complicated registration processes, just the details needed to manage the library."
+            ]
+          },
+          {
+            heading: "The technology behind it",
+            paragraphs: [
+              "We worked with Python for the application logic, Tkinter for the desktop interface, and SQLite for local database management.",
+              "For barcode generation, we used the python-barcode library, with Pillow for image output.",
+              "The stack was relatively lightweight, which suited our original idea of building an offline desktop application."
+            ]
+          },
+          {
+            heading: "Things didn't go as planned",
+            paragraphs: [
+              "Well, the idea sounded better than the actual implementation.",
+              "As development progressed, we realised that putting together individual features wasn't the same as building a complete, usable application.",
+              "The interface was much simpler than what we had originally imagined. Some functionality needed more work, and getting the different components to communicate properly was a bigger task than expected.",
+              "Barcode generation introduced additional dependencies, while scanning required its own implementation.",
+              "There was also the challenge of making sure student records, book availability, and issue/return transactions worked together correctly.",
+              "Eventually, the gap between what we had imagined and what we had actually built became pretty clear.",
+              "It wasn't the library management software we had envisioned for our school."
+            ]
+          },
+          {
+            heading: "Working together",
+            paragraphs: [
+              "This was one of our collaborative experiments.",
+              "I worked on the project alongside my friend, Agastya. We shared the idea of building something practical for our school's library and explored different ways to bring it to life.",
+              "You can check out his portfolio and other work here:",
+              "**Agastya Malunjkar**: https://agm024-portfolio.vercel.app/"
+            ]
+          },
+          {
+            heading: "Special thanks",
+            paragraphs: [
+              "A special mention to **Aadvik Pandey**.",
+              "The inspiration behind taking the initiative to build something for our school came from him. Even after graduating from our school, he continued to inspire us to create something useful for the school community.",
+              "One of his projects, Varta, is a school communication platform designed to make announcements more organised and relevant. Instead of relying on multiple WhatsApp groups, Varta allows teachers to send announcements to specific audiences based on parameters such as standards and roles. It also includes features like passwordless OTP login, real-time updates, rich media support, and multi-parameter search.",
+              "The idea behind Varta is to solve a real problem in the school environment through software. Seeing initiatives like this encouraged us to think about what we could build for our own school.",
+              "For us, that meant looking at the library and its transition from traditional Excel-based records towards digital management.",
+              "Although our project didn't turn out exactly as we had planned, the inspiration behind starting it remains an important part of its story.",
+              "Thank you, **Aadvik**, for inspiring us to take this initiative.",
+              "You can find him and explore his work here: https://aadvikpandey.com/"
+            ]
+          },
+          {
+            heading: "Looking back",
+            paragraphs: [
+              "It's funny looking back at projects like this.",
+              "At the time, we had an idea, opened our editors, started writing code, and tried to solve a real problem in our school.",
+              "We didn't have everything figured out, and the final result certainly wasn't what we had pictured. We didn't end up with a finished system that replaced the library's existing workflow.",
+              "But I don't think every project needs to turn into a finished product.",
+              "Some projects teach you how to approach problems. Others teach you what not to do next time. And some simply remind you how much you've grown since you first started writing code.",
+              "This library management system was one of those projects. It started with a simple thought: our school's library was going digital, so why not try building the software for it ourselves?",
+              "Started in 2024. Built together. Left behind in 2025. Never revisited since.",
+              "**And that's its story.**"
+            ]
+          }
+        ]
+      },
+      {
+        slug: "how-i-started",
+        date: "2025",
+        datetime: "2025-01",
+        readTime: "6 min read",
+        title: "How I got into coding?",
+        description: "I started breaking things around 2020, learned to fix them, and somehow never stopped.",
+        url: "write-up-how-i-started.html",
+        sections: [
+          {
+            heading: "Where it started",
+            paragraphs: [
+              "I didn't start coding because I wanted to become a software engineer. I started because I wanted to understand how things worked.",
+              "My journey with software development started around January 2020, before COVID changed almost everything.",
+              "Back then, I didn't have a roadmap, a mentor, or a clear idea of what I was doing. I was just curious. I wanted to build things, understand how software worked, and figure out how a few lines of code could turn into something people could actually use.",
+              "Most of my learning happened through experimentation. I'd write code, break things, search for solutions, try again, and sometimes spend hours debugging something that turned out to be a tiny mistake. There wasn't always someone to ask for help. Quite often, the only way forward was to figure it out myself.",
+              "And honestly, I enjoyed that process."
+            ]
+          },
+          {
+            heading: "When everything changed",
+            paragraphs: [
+              "For a long time, development meant writing almost everything manually. If something broke, I'd sit there trying to understand why. Sometimes a problem that should have taken minutes would consume days.",
+              "Then, in 2022, I started experimenting with ChatGPT.",
+              "I remember being stuck on a major bug for almost a month. I had tried different approaches, gone through the code repeatedly, and still couldn't figure it out. ChatGPT helped me solve it in roughly an hour.",
+              "That was a turning point.",
+              "It wasn't just about fixing a bug. It made me reconsider how software could be built.",
+              "I started spending more time understanding code, exploring architectures, experimenting with AI tools, and figuring out how to use them to move faster. My approach to development changed quite a bit.",
+              "But I also learned something important: generating code is one thing; understanding what you're building is another."
+            ]
+          },
+          {
+            heading: "Learning by building",
+            paragraphs: [
+              "I never really followed a conventional learning path.",
+              "Over the years, I explored different programming languages, frameworks, technologies, and approaches. Some experiments went nowhere. Some projects taught me more than any tutorial could.",
+              "I also spent time working on projects for others, learning how to approach real requirements rather than just building things because they looked interesting.",
+              "Not everything worked out. Some ideas stayed unfinished, some implementations didn't scale, and some decisions had to be reconsidered.",
+              "But every project left me with something new to learn."
+            ]
+          },
+          {
+            heading: "Coming back to the fundamentals",
+            paragraphs: [
+              "By 2025, I found myself returning to something I had gradually moved away from: writing code more hands-on.",
+              "AI tools had become incredibly useful, but I was also beginning to notice their limitations, especially when projects became larger and more complex.",
+              "I wanted to understand more of what was happening underneath the abstractions. I wanted to be able to build, debug, and make architectural decisions without depending entirely on generated solutions.",
+              "So I started getting closer to the code again.",
+              "I don't think AI and traditional development have to compete with each other. I see them as different parts of the same process. AI can accelerate development, but engineering still requires understanding, judgment, and responsibility.",
+              "That balance is something I'm still figuring out."
+            ]
+          },
+          {
+            heading: "What I have learned along the way",
+            paragraphs: [
+              "Looking back, I don't think the most important thing I've learned is a programming language, framework, or particular technology.",
+              "It's how to approach problems.",
+              "I've learned that:",
+              "- You don't need to understand everything before you start building.",
+              "- Tutorials can teach you syntax, but projects teach you engineering.",
+              "- Debugging is not wasted time; it's part of understanding a system.",
+              "- AI can make you faster, but it cannot replace your responsibility to understand what you build.",
+              "- Not every project needs to become a startup, and not every experiment needs to succeed.",
+              "- Sometimes the most valuable thing you gain from a project is knowing what not to do next time.",
+              "I've also learned to be comfortable with not knowing something. Technology changes constantly, and pretending to know everything is probably one of the worst approaches a developer can take."
+            ]
+          },
+          {
+            heading: "What's next?",
+            paragraphs: [
+              "I'm still learning, still experimenting, and still building.",
+              "I have interests beyond conventional web development, particularly artificial intelligence, foundation models, agentic systems, and Apple's software ecosystem. I want to explore how much further software engineering can go and what becomes possible when we combine strong engineering fundamentals with newer technologies.",
+              "There are ideas I haven't talked much about yet, and projects that are still in their early stages.",
+              "I don't know exactly where this journey will take me. I do know that I want to keep building things that are useful, understand the technology behind them, and challenge myself with problems that don't have obvious solutions.",
+              "If there's one thing that has stayed consistent since January 2020, it's curiosity.",
+              "I started by trying to understand how a few lines of code worked.",
+              "I'm still trying to understand how things work. Just at a much bigger scale now.",
+              "And I think that's the best part of this journey: I'm nowhere near finished."
+            ]
+          }
+        ]
+      }
     ]
   }
 };

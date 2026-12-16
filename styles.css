@@ -1066,6 +1066,11 @@ a {
   border-color: var(--accent-strong);
 }
 
+.detail-article strong {
+  color: var(--text);
+  font-weight: 500;
+}
+
 /* ---------- contact ---------- */
 
 .mail {
