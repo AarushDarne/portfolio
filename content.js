@@ -200,51 +200,31 @@ window.SITE = {
         url: "write-up-how-i-started.html",
         sections: [
           {
-            heading: "Where it started",
+            heading: "",
             paragraphs: [
               "I didn't start coding because I wanted to become a software engineer. I started because I wanted to understand how things worked.",
               "My journey with software development started around January 2020, before COVID changed almost everything.",
               "Back then, I didn't have a roadmap, a mentor, or a clear idea of what I was doing. I was just curious. I wanted to build things, understand how software worked, and figure out how a few lines of code could turn into something people could actually use.",
               "Most of my learning happened through experimentation. I'd write code, break things, search for solutions, try again, and sometimes spend hours debugging something that turned out to be a tiny mistake. There wasn't always someone to ask for help. Quite often, the only way forward was to figure it out myself.",
-              "And honestly, I enjoyed that process."
-            ]
-          },
-          {
-            heading: "When everything changed",
-            paragraphs: [
+              "And honestly, I enjoyed that process.",
               "For a long time, development meant writing almost everything manually. If something broke, I'd sit there trying to understand why. Sometimes a problem that should have taken minutes would consume days.",
               "Then, in 2022, I started experimenting with ChatGPT.",
               "I remember being stuck on a major bug for almost a month. I had tried different approaches, gone through the code repeatedly, and still couldn't figure it out. ChatGPT helped me solve it in roughly an hour.",
               "That was a turning point.",
               "It wasn't just about fixing a bug. It made me reconsider how software could be built.",
               "I started spending more time understanding code, exploring architectures, experimenting with AI tools, and figuring out how to use them to move faster. My approach to development changed quite a bit.",
-              "But I also learned something important: generating code is one thing; understanding what you're building is another."
-            ]
-          },
-          {
-            heading: "Learning by building",
-            paragraphs: [
+              "But I also learned something important: generating code is one thing; understanding what you're building is another.",
               "I never really followed a conventional learning path.",
               "Over the years, I explored different programming languages, frameworks, technologies, and approaches. Some experiments went nowhere. Some projects taught me more than any tutorial could.",
               "I also spent time working on projects for others, learning how to approach real requirements rather than just building things because they looked interesting.",
               "Not everything worked out. Some ideas stayed unfinished, some implementations didn't scale, and some decisions had to be reconsidered.",
-              "But every project left me with something new to learn."
-            ]
-          },
-          {
-            heading: "Coming back to the fundamentals",
-            paragraphs: [
+              "But every project left me with something new to learn.",
               "By 2025, I found myself returning to something I had gradually moved away from: writing code more hands-on.",
               "AI tools had become incredibly useful, but I was also beginning to notice their limitations, especially when projects became larger and more complex.",
               "I wanted to understand more of what was happening underneath the abstractions. I wanted to be able to build, debug, and make architectural decisions without depending entirely on generated solutions.",
               "So I started getting closer to the code again.",
               "I don't think AI and traditional development have to compete with each other. I see them as different parts of the same process. AI can accelerate development, but engineering still requires understanding, judgment, and responsibility.",
-              "That balance is something I'm still figuring out."
-            ]
-          },
-          {
-            heading: "What I have learned along the way",
-            paragraphs: [
+              "That balance is something I'm still figuring out.",
               "Looking back, I don't think the most important thing I've learned is a programming language, framework, or particular technology.",
               "It's how to approach problems.",
               "I've learned that:",
@@ -254,12 +234,7 @@ window.SITE = {
               "- AI can make you faster, but it cannot replace your responsibility to understand what you build.",
               "- Not every project needs to become a startup, and not every experiment needs to succeed.",
               "- Sometimes the most valuable thing you gain from a project is knowing what not to do next time.",
-              "I've also learned to be comfortable with not knowing something. Technology changes constantly, and pretending to know everything is probably one of the worst approaches a developer can take."
-            ]
-          },
-          {
-            heading: "What's next?",
-            paragraphs: [
+              "I've also learned to be comfortable with not knowing something. Technology changes constantly, and pretending to know everything is probably one of the worst approaches a developer can take.",
               "I'm still learning, still experimenting, and still building.",
               "I have interests beyond conventional web development, particularly artificial intelligence, foundation models, agentic systems, and Apple's software ecosystem. I want to explore how much further software engineering can go and what becomes possible when we combine strong engineering fundamentals with newer technologies.",
               "There are ideas I haven't talked much about yet, and projects that are still in their early stages.",

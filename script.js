@@ -301,7 +301,7 @@
     body.textContent = '';
     item.sections.forEach(function (section) {
       var block = node('section');
-      block.appendChild(node('h2', null, section.heading));
+      if (section.heading) block.appendChild(node('h2', null, section.heading));
       (section.paragraphs || []).forEach(function (text) {
         block.appendChild(node('p', null, text));
       });
