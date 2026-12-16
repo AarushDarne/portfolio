@@ -155,36 +155,134 @@ window.SITE = {
     lead: {
       slug: "building-verifact",
       date: "2026",
-      readTime: "5 min read",
+      readTime: "8 min read",
       title: "Why I'm building VeriFact AI?",
-      description: "VeriFact AI started with a simple idea: why should checking whether something is true require so much manual effort?",
+      description: "The internet has made information easier to access than ever. But figuring out whether that information is actually true is becoming increasingly difficult.",
       url: "write-up-building-verifact.html",
       sections: [
         {
           heading: "Where it started",
           paragraphs: [
-            "VeriFact AI started with a simple idea: why should checking whether something is true require so much manual effort?",
-            "I began working on it in February 2026, building everything from the initial interface to the verification system. What started as an idea gradually turned into an AI-powered fact-checking platform that can analyse claims, URLs, and articles."
+            "The internet has made information easier to access than ever. But figuring out whether that information is actually true is becoming increasingly difficult.",
+            "I started working on VeriFact AI in February 2026 with a question in mind:",
+            "What if verifying something you see online was as simple as submitting it to a platform and getting an evidence-backed explanation?",
+            "It sounds straightforward. Submit a claim, let AI analyse it, and receive an answer.",
+            "But building something like this properly requires much more than connecting an AI model to a search engine."
           ]
         },
         {
-          heading: "What it does",
+          heading: "The problem I wanted to solve",
           paragraphs: [
-            "The project uses Retrieval-Augmented Generation (RAG) to retrieve information from public sources and analyse supporting and contradicting evidence.",
-            "The goal is not just to give someone a True or False answer, but to show them why, where the information came from, and how confident the system is."
+            "Every day, we come across hundreds of claims online. They appear in social media posts, news articles, screenshots, videos, websites, and everyday conversations.",
+            "Some are accurate. Some are misleading. Others are completely fabricated.",
+            "The problem isn't necessarily that information is unavailable. There are plenty of search engines, news websites, and fact-checking organisations. The problem is that finding reliable evidence, comparing different sources, and understanding why something is true or false takes time.",
+            "I wanted to make that process easier.",
+            "Not by creating another chatbot that confidently answers questions, but by building a system that retrieves information, examines evidence, and explains its conclusions.",
+            "That became the idea behind VeriFact AI."
           ]
         },
         {
-          heading: "The slow parts",
+          heading: "What is VeriFact AI?",
           paragraphs: [
-            "Building it hasn't exactly been straightforward. My old, slow laptop made development considerably more time-consuming. The interface took around four months, followed by approximately six months of work on live verification.",
-            "There's still benchmarking, testing, and polishing left before launch."
+            "VeriFact AI is an AI-powered fact-checking platform built around Retrieval-Augmented Generation (RAG), trusted public sources, and transparent AI reasoning.",
+            "Rather than limiting verification to plain text, the platform supports different types of input.",
+            "Users can submit:",
+            "- Claims: A statement they want to verify.",
+            "- URLs: Links to webpages containing information they want checked.",
+            "- Articles: Longer pieces of written content.",
+            "- Screenshots: Images containing claims or potentially misleading information.",
+            "VeriFact AI processes the submitted information and produces a structured verification result containing a verdict, confidence score, supporting citations, reasoning, and potential contradictions.",
+            "The objective isn't simply to tell someone whether something is true or false. It's to show them what evidence supports that conclusion and where uncertainty remains."
           ]
         },
         {
-          heading: "The point",
+          heading: "The engineering behind it",
           paragraphs: [
-            "Don't just tell people what's true. Show them the evidence so they can understand it themselves."
+            "One of the first things I discovered was that a fact-checking system needs much more than a language model.",
+            "A model can generate a convincing explanation even when it doesn't have sufficient evidence. That's precisely the kind of behaviour I wanted to avoid.",
+            "I started exploring how Retrieval-Augmented Generation could help.",
+            "Instead of relying entirely on what a model already knows, RAG allows the system to retrieve relevant information from external sources and use that evidence as context when generating its response.",
+            "This became an important part of VeriFact AI's architecture.",
+            "The verification pipeline brings together several components:",
+            "1. Input processing: Accepting and validating the information submitted by the user.",
+            "2. Query generation: Understanding the claim and generating relevant search queries.",
+            "3. Information retrieval: Finding potentially useful information from external sources.",
+            "4. Content extraction: Retrieving readable content from webpages.",
+            "5. Evidence selection: Identifying relevant information and preparing it for analysis.",
+            "6. AI reasoning: Evaluating the collected evidence and generating a structured assessment.",
+            "7. Validation: Checking the generated response against the expected structure and available evidence.",
+            "8. Result generation: Returning the verdict, confidence, citations, and explanation.",
+            "Keeping these components separate makes the system easier to reason about, maintain, and improve."
+          ]
+        },
+        {
+          heading: "Designing for evidence, not just answers",
+          paragraphs: [
+            "A major design principle behind VeriFact AI is that an AI-generated answer shouldn't automatically be treated as a verified answer.",
+            "The system needs to consider the quality and relevance of the retrieved information.",
+            "For example, finding several webpages that repeat the same statement doesn't necessarily mean the statement is true. Similarly, two sources may present conflicting information, or the available evidence may not be sufficient to reach a conclusion.",
+            "These situations require more careful reasoning.",
+            "That's why VeriFact AI uses structured verdicts:",
+            "- Supported: The available evidence supports the claim.",
+            "- Contradicted: The available evidence conflicts with the claim.",
+            "- Inconclusive: There isn't sufficient reliable evidence to reach a confident conclusion.",
+            "The confidence score provides additional context, while citations allow users to examine the underlying sources themselves.",
+            "I consider uncertainty an important part of the system. A reliable fact-checking platform shouldn't manufacture certainty simply because a user expects a definitive answer."
+          ]
+        },
+        {
+          heading: "Security and reliability",
+          paragraphs: [
+            "Another important part of building VeriFact AI was considering what happens beyond the ideal use case.",
+            "Users can submit external URLs, which means the system must treat those inputs carefully.",
+            "The backend incorporates safeguards around external requests, including protections against unsafe network destinations, response-size limits, content-type validation, and input restrictions.",
+            "Caching also plays an important role in reducing unnecessary requests and improving efficiency.",
+            "These engineering decisions might not be visible in the interface, but they contribute to making the overall platform more dependable."
+          ]
+        },
+        {
+          heading: "Building within constraints",
+          paragraphs: [
+            "I wanted to keep development as close to zero-cost as possible.",
+            "That meant being selective about external services, API usage, infrastructure, and model selection.",
+            "Instead of depending on expensive services for every component, I explored alternatives that could fit within the project's constraints.",
+            "I also made a conscious decision not to introduce technologies simply because they were popular.",
+            "For example, I didn't want to add a vector database or embeddings without a clear architectural reason. Every additional component introduces complexity, maintenance requirements, and potential failure points.",
+            "My preference was to understand the system's actual requirements first and then choose the technology.",
+            "Working with an older, relatively slow laptop also made development more challenging. Tasks that might otherwise be straightforward sometimes required considerably more patience.",
+            "But these limitations influenced how I approached the architecture and resource usage."
+          ]
+        },
+        {
+          heading: "The interface and user experience",
+          paragraphs: [
+            "I wanted VeriFact AI to feel like a proper product rather than a technical demonstration.",
+            "Fact-checking can involve complicated processes, but users shouldn't have to understand the underlying architecture to use the platform.",
+            "The interface is designed around a simple interaction: provide information and receive an understandable verification result.",
+            "The experience brings together the different input modes, verification progress, verdict presentation, confidence information, citations, and reasoning.",
+            "The goal is to make the result understandable without hiding the complexity or evidence behind it."
+          ]
+        },
+        {
+          heading: "What building VeriFact AI taught me",
+          paragraphs: [
+            "This project changed how I think about AI engineering.",
+            "It's easy to focus on the model being used when building an AI application. But the model is only one component of a much larger system.",
+            "How does it receive information? Where does that information come from? How is it processed? Can the result be verified? What happens when sources disagree? What happens when the model gets something wrong?",
+            "These questions matter just as much as model selection.",
+            "I've learned that building an AI-powered product isn't simply about making a model do something impressive.",
+            "It's about designing an entire system around it.",
+            "Sometimes the most important engineering decision isn't which model to use. It's deciding what the model should not be allowed to do."
+          ]
+        },
+        {
+          heading: "The idea behind VeriFact AI",
+          paragraphs: [
+            "VeriFact AI started with a simple observation: information is everywhere, but understanding its credibility isn't always easy.",
+            "I wanted to build something that could help people move beyond simply receiving AI-generated answers and start examining the evidence behind them.",
+            "That meant thinking about retrieval, reasoning, source quality, uncertainty, security, and the overall user experience as parts of one system.",
+            "The most important principle behind the project is that an answer should be more than convincing. It should be explainable, traceable, and grounded in evidence.",
+            "Because information shouldn't just be easy to find. It should be easier to verify."
           ]
         }
       ]
