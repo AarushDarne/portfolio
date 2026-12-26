@@ -11,10 +11,13 @@
    - The caseStudy / url values point at the detail pages that ship
      with the site. Change them only if you rename those files.
    - Add or edit sections to change the text on a detail page.
+   - Start a line with "- " for a bullet or "1. " for a numbered item.
    - Reload the page after saving.
 
-   The HTML also contains copies of the lists so the site still reads
-   without JavaScript. Ignore those copies; this file wins.
+   The HTML also contains copies of the lists and the article text, so
+   search engines and visitors without JavaScript can read them. With
+   JavaScript on, this file wins. After editing here, update the copy in
+   the matching HTML page too.
    ------------------------------------------------------------------- */
 
 window.SITE = {
@@ -53,7 +56,7 @@ window.SITE = {
       pinned: true
     },
     {
-      name: "Certified Ethical Hacker (CEH)",
+      name: "Ethical Hacker",
       issuer: "Cisco",
       issued: "Aug 2026",
       credentialId: "726cb229-556f-4bb0-90b3-b92ce4346e85",

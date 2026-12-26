@@ -341,10 +341,24 @@
     item.sections.forEach(function (section) {
       var block = node('section');
       if (section.heading) block.appendChild(node('h2', null, section.heading));
+      var list = null;
       (section.paragraphs || []).forEach(function (text) {
-        var p = node('p');
-        appendTextWithLinks(p, text);
-        block.appendChild(p);
+        var marker = /^(-|\d+\.)\s+/.exec(text);
+        if (!marker) {
+          list = null;
+          var p = node('p');
+          appendTextWithLinks(p, text);
+          block.appendChild(p);
+          return;
+        }
+        var tag = marker[1] === '-' ? 'ul' : 'ol';
+        if (!list || list.tagName.toLowerCase() !== tag) {
+          list = node(tag);
+          block.appendChild(list);
+        }
+        var item = node('li');
+        appendTextWithLinks(item, text.slice(marker[0].length));
+        list.appendChild(item);
       });
       body.appendChild(block);
     });
