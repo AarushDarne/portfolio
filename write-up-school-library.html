@@ -9,6 +9,11 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="The school library system which we never finished! — Write-up — Aarush Darne">
 <meta property="og:description" content="Not every project becomes a success story. Some just become memories in your development journey.">
+<meta property="og:image" content="https://aarushd.vercel.app/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Aarush Darne, AI &amp; Software developer">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23f3eee3'/%3E%3Ccircle cx='16' cy='16' r='5' fill='%23d97757'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="styles.css">
 <script>
@@ -66,14 +71,90 @@
 </header>
 <main id="main" data-detail="writeup:school-library">
   <div class="wrap page-head">
-    <p class="meta" data-detail-meta>Write-up</p>
+    <p class="meta" data-detail-meta>Write-up — 2025 · 5 min read</p>
     <h1 data-detail-title>The school library system which we never finished!</h1>
     <p class="page-lede" data-detail-lede>Not every project becomes a success story. Some just become memories in your development journey.</p>
   </div>
   <div class="wrap page-body">
-    <dl class="detail-facts" data-detail-facts></dl>
+    <dl class="detail-facts" data-detail-facts>
+      <div><dt>Published</dt><dd>2025</dd></div>
+      <div><dt>Reading time</dt><dd>5 min read</dd></div>
+    </dl>
     <article class="detail-article" data-detail-body>
-      <noscript><p>This page fills in its text with a small script. Turn on JavaScript to read it.</p></noscript>
+      <!-- Rendered from content.js on load; this markup is the no-JS fallback. -->
+      <section>
+        <h2>Where it started</h2>
+        <p>Back in 2024, my friend Agastya and I decided to build something for our own school.</p>
+        <p>At the time, our school's library was moving towards digital management. Traditional Excel spreadsheets were being used for record-keeping, and we thought there was an opportunity to make the process more organised with dedicated software.</p>
+        <p>Instead of relying on spreadsheets for everything, why not build an actual library management system for our school?</p>
+        <p>That was where the idea started.</p>
+      </section>
+      <section>
+        <h2>The idea</h2>
+        <p>We wanted to create a desktop application specifically for our school's library.</p>
+        <p>The goal was to make everyday library operations easier by bringing book records, student information, donations, and issue/return records into one place.</p>
+        <p>We also wanted it to work completely offline, without depending on an internet connection or cloud services.</p>
+        <p>It wasn't meant to be some massive software product. We just wanted to build something practical that could help our school's library move beyond traditional Excel-based record-keeping.</p>
+      </section>
+      <section>
+        <h2>What we wanted to build</h2>
+        <p>We had quite a few features in mind:</p>
+        <ul>
+          <li>Book Management: Register books with their titles, authors, ISBNs, and other details.</li>
+          <li>Barcode Generation: Generate unique barcodes for books to make identification easier.</li>
+          <li>Barcode Scanning: Scan books during issue and return operations.</li>
+          <li>Student Management: Maintain student records using their name, standard, division, and roll number.</li>
+          <li>Donation Records: Keep track of books donated to the library and their contributors.</li>
+          <li>Issue and Return System: Record which student borrowed a book, when it was issued, and when it was returned.</li>
+          <li>Offline Database: Store everything locally without requiring an internet connection.</li>
+        </ul>
+        <p>We wanted to keep it simple and relevant to our school. No unnecessary student contact information or complicated registration processes, just the details needed to manage the library.</p>
+      </section>
+      <section>
+        <h2>The technology behind it</h2>
+        <p>We worked with Python for the application logic, Tkinter for the desktop interface, and SQLite for local database management.</p>
+        <p>For barcode generation, we used the python-barcode library, with Pillow for image output.</p>
+        <p>The stack was relatively lightweight, which suited our original idea of building an offline desktop application.</p>
+      </section>
+      <section>
+        <h2>Things didn't go as planned</h2>
+        <p>Well, the idea sounded better than the actual implementation.</p>
+        <p>As development progressed, we realised that putting together individual features wasn't the same as building a complete, usable application.</p>
+        <p>The interface was much simpler than what we had originally imagined. Some functionality needed more work, and getting the different components to communicate properly was a bigger task than expected.</p>
+        <p>Barcode generation introduced additional dependencies, while scanning required its own implementation.</p>
+        <p>There was also the challenge of making sure student records, book availability, and issue/return transactions worked together correctly.</p>
+        <p>Eventually, the gap between what we had imagined and what we had actually built became pretty clear.</p>
+        <p>It wasn't the library management software we had envisioned for our school.</p>
+      </section>
+      <section>
+        <h2>Working together</h2>
+        <p>This was one of our collaborative experiments.</p>
+        <p>I worked on the project alongside my friend, Agastya. We shared the idea of building something practical for our school's library and explored different ways to bring it to life.</p>
+        <p>You can check out his portfolio and other work here:</p>
+        <p><strong>Agastya Malunjkar</strong>: <a href="https://agm024-portfolio.vercel.app/" target="_blank" rel="noopener noreferrer">agm024-portfolio.vercel.app</a></p>
+      </section>
+      <section>
+        <h2>Special thanks</h2>
+        <p>A special mention to <strong>Aadvik Pandey</strong>.</p>
+        <p>The inspiration behind taking the initiative to build something for our school came from him. Even after graduating from our school, he continued to inspire us to create something useful for the school community.</p>
+        <p>One of his projects, Varta, is a school communication platform designed to make announcements more organised and relevant. Instead of relying on multiple WhatsApp groups, Varta allows teachers to send announcements to specific audiences based on parameters such as standards and roles. It also includes features like passwordless OTP login, real-time updates, rich media support, and multi-parameter search.</p>
+        <p>The idea behind Varta is to solve a real problem in the school environment through software. Seeing initiatives like this encouraged us to think about what we could build for our own school.</p>
+        <p>For us, that meant looking at the library and its transition from traditional Excel-based records towards digital management.</p>
+        <p>Although our project didn't turn out exactly as we had planned, the inspiration behind starting it remains an important part of its story.</p>
+        <p>Thank you, <strong>Aadvik</strong>, for inspiring us to take this initiative.</p>
+        <p>You can find him and explore his work here: <a href="https://aadvikpandey.com/" target="_blank" rel="noopener noreferrer">aadvikpandey.com</a></p>
+      </section>
+      <section>
+        <h2>Looking back</h2>
+        <p>It's funny looking back at projects like this.</p>
+        <p>At the time, we had an idea, opened our editors, started writing code, and tried to solve a real problem in our school.</p>
+        <p>We didn't have everything figured out, and the final result certainly wasn't what we had pictured. We didn't end up with a finished system that replaced the library's existing workflow.</p>
+        <p>But I don't think every project needs to turn into a finished product.</p>
+        <p>Some projects teach you how to approach problems. Others teach you what not to do next time. And some simply remind you how much you've grown since you first started writing code.</p>
+        <p>This library management system was one of those projects. It started with a simple thought: our school's library was going digital, so why not try building the software for it ourselves?</p>
+        <p>Started in 2024. Built together. Left behind in 2025. Never revisited since.</p>
+        <p><strong>And that's its story.</strong></p>
+      </section>
     </article>
     <p class="page-foot-link"><a class="quiet-link" href="write-ups.html">Back to write-ups</a></p>
   </div>

@@ -9,6 +9,11 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="VeriFact AI — Case study — Aarush Darne">
 <meta property="og:description" content="An AI-powered fact-checking platform that verifies claims, URLs, and articles with evidence retrieval, citations and transparent reasoning.">
+<meta property="og:image" content="https://aarushd.vercel.app/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Aarush Darne, AI &amp; Software developer">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23f3eee3'/%3E%3Ccircle cx='16' cy='16' r='5' fill='%23d97757'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="styles.css">
 <script>
@@ -93,15 +98,32 @@
 
 <main id="main" data-detail="project:verifact-ai">
   <div class="wrap page-head">
-    <p class="meta" data-detail-meta>Case study</p>
+    <p class="meta" data-detail-meta>Case study — 2026</p>
     <h1 data-detail-title>VeriFact AI</h1>
-    <p class="page-lede" data-detail-lede>An AI-powered fact-checking platform that verifies claims, URLs, and articles with evidence retrieval, citations and transparent reasoning.</p>
+    <p class="page-lede" data-detail-lede>An AI-powered fact-checking platform that verifies claims, URLs, and articles. It retrieves evidence from public sources and returns a verdict with a confidence score, citations, and an explanation.</p>
   </div>
 
   <div class="wrap page-body">
-    <dl class="detail-facts" data-detail-facts></dl>
+    <dl class="detail-facts" data-detail-facts>
+      <div><dt>Stack</dt><dd>Next.js, React, TypeScript, RAG, and Groq</dd></div>
+      <div><dt>Year</dt><dd>2026</dd></div>
+    </dl>
     <article class="detail-article" data-detail-body>
-      <noscript><p>This page fills in its text with a small script. Turn on JavaScript to read it.</p></noscript>
+      <!-- Rendered from content.js on load; this markup is the no-JS fallback. -->
+      <section>
+        <h2>The problem</h2>
+        <p>Assessing the credibility of online information often means manually searching multiple sources and comparing conflicting claims. It is slow, and it is easy to miss the contradiction that matters.</p>
+      </section>
+      <section>
+        <h2>How it works</h2>
+        <p>VeriFact AI accepts a claim, a URL, or a full article. It retrieves relevant information from public sources, evaluates supporting and contradicting evidence, then presents a structured result.</p>
+        <p>The workflow uses Retrieval-Augmented Generation (RAG), combining source retrieval with AI-assisted evidence analysis rather than relying on a model answer alone.</p>
+      </section>
+      <section>
+        <h2>What it shows</h2>
+        <p>Each check returns a verdict — Supported, Contradicted, or Inconclusive — along with a confidence score, source citations, a reasoning explanation, and contradiction detection.</p>
+        <p>The website is a pre-launch preview. Live verification is in development and is being tested and refined before a full launch.</p>
+      </section>
     </article>
 
     <p class="page-foot-link"><a class="quiet-link" href="work.html">Back to work</a></p>
