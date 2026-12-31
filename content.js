@@ -126,7 +126,7 @@ window.SITE = {
       name: "VeriFact AI",
       description: "An AI-powered fact-checking platform that verifies claims, URLs, and articles. It retrieves evidence from public sources and returns a verdict with a confidence score, citations, and an explanation.",
       note: "Pre-launch prototype. Live verification is undergoing further testing, benchmarking, and refinement.",
-      stack: "Next.js, React, TypeScript, RAG, and Groq",
+      stack: "Next.js, React, TypeScript, RAG, Groq, and MCP",
       year: "2026",
       caseStudy: "case-verifact.html",
       sections: [
@@ -141,6 +141,17 @@ window.SITE = {
           paragraphs: [
             "VeriFact AI accepts a claim, a URL, or a full article. It retrieves relevant information from public sources, evaluates supporting and contradicting evidence, then presents a structured result.",
             "The workflow uses Retrieval-Augmented Generation (RAG), combining source retrieval with AI-assisted evidence analysis rather than relying on a model answer alone."
+          ]
+        },
+        {
+          heading: "Use it from an AI assistant",
+          paragraphs: [
+            "VeriFact AI also has a Model Context Protocol (MCP) server. MCP is an open standard that lets AI assistants use outside tools, so an assistant such as Claude can run a fact-check from inside a conversation.",
+            "The server provides one tool, check_claim. It accepts three kinds of input:",
+            "- Claim: A full sentence to verify.",
+            "- URL: The address of a web page to check.",
+            "- Article: Pasted article text, up to 5,000 characters.",
+            "For each check, the tool searches the web, reads up to five pages, and returns a verdict with a confidence score, quotes from those pages, and links to the sources."
           ]
         },
         {
