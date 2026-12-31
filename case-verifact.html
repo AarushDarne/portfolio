@@ -105,7 +105,7 @@
 
   <div class="wrap page-body">
     <dl class="detail-facts" data-detail-facts>
-      <div><dt>Stack</dt><dd>Next.js, React, TypeScript, RAG, and Groq</dd></div>
+      <div><dt>Stack</dt><dd>Next.js, React, TypeScript, RAG, Groq, and MCP</dd></div>
       <div><dt>Year</dt><dd>2026</dd></div>
     </dl>
     <article class="detail-article" data-detail-body>
@@ -118,6 +118,17 @@
         <h2>How it works</h2>
         <p>VeriFact AI accepts a claim, a URL, or a full article. It retrieves relevant information from public sources, evaluates supporting and contradicting evidence, then presents a structured result.</p>
         <p>The workflow uses Retrieval-Augmented Generation (RAG), combining source retrieval with AI-assisted evidence analysis rather than relying on a model answer alone.</p>
+      </section>
+      <section>
+        <h2>Use it from an AI assistant</h2>
+        <p>VeriFact AI also has a Model Context Protocol (MCP) server. MCP is an open standard that lets AI assistants use outside tools, so an assistant such as Claude can run a fact-check from inside a conversation.</p>
+        <p>The server provides one tool, check_claim. It accepts three kinds of input:</p>
+        <ul>
+          <li>Claim: A full sentence to verify.</li>
+          <li>URL: The address of a web page to check.</li>
+          <li>Article: Pasted article text, up to 5,000 characters.</li>
+        </ul>
+        <p>For each check, the tool searches the web, reads up to five pages, and returns a verdict with a confidence score, quotes from those pages, and links to the sources.</p>
       </section>
       <section>
         <h2>What it shows</h2>
