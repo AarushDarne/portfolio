@@ -998,6 +998,42 @@ a {
   color: var(--muted);
 }
 
+/* ---------- papers ---------- */
+
+.papers {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.paper {
+  padding: 4px 0 36px;
+  border-bottom: 1px solid var(--line);
+}
+
+.paper + .paper {
+  padding-top: 32px;
+}
+
+.paper .lead-title {
+  max-width: 40ch;
+}
+
+.paper .lead-desc {
+  max-width: 72ch;
+}
+
+.paper .lead-link {
+  overflow-wrap: anywhere;
+}
+
+.paper-authors {
+  margin-top: 10px;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.6;
+}
+
 /* ---------- case studies and write ups ---------- */
 
 .detail-facts {
