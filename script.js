@@ -183,6 +183,34 @@
     });
   }
 
+  function renderPapers(data) {
+    var list = document.querySelector('.papers');
+    if (!list) return;
+    list.textContent = '';
+    data.forEach(function (paper) {
+      var url = 'https://doi.org/' + paper.doi;
+      var item = node('li', 'paper');
+
+      var meta = node('p', 'meta', paper.type + ' ');
+      var dot = node('span', null, '·');
+      dot.setAttribute('aria-hidden', 'true');
+      meta.appendChild(dot);
+      meta.appendChild(document.createTextNode(' '));
+      var date = node('time', null, paper.date);
+      date.setAttribute('datetime', paper.datetime);
+      meta.appendChild(date);
+      item.appendChild(meta);
+
+      var title = node('h2', 'lead-title');
+      title.appendChild(anchor(url, paper.title, null, 'paper URL'));
+      item.appendChild(title);
+      item.appendChild(node('p', 'paper-authors', paper.authors));
+      item.appendChild(node('p', 'lead-desc', paper.summary));
+      item.appendChild(anchor(url, 'DOI: ' + paper.doi, 'quiet-link lead-link', 'paper URL'));
+      list.appendChild(item);
+    });
+  }
+
   function renderContact(data) {
     if (data.email) {
       document.querySelectorAll('a[data-email]').forEach(function (link) {
@@ -368,6 +396,7 @@
     if (site.recent) renderRecent(site.recent);
     if (site.projects) renderProjects(site.projects);
     if (site.writeUps) renderWriteUps(site.writeUps);
+    if (site.papers) renderPapers(site.papers);
     if (site.certifications) renderCertifications(site.certifications);
     renderContact(site);
     renderDetail(site);

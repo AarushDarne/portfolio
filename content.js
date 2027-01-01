@@ -2,9 +2,9 @@
    CONTENT — edit this file to replace the placeholders.
 
    Everything below is drawn from here when the page loads:
-   the recent list, the work page, the write-ups page, the email
-   address, the GitHub / LinkedIn links, and every case study and
-   write-up detail page.
+   the recent list, the work page, the write-ups page, the papers
+   page, the email address, the GitHub / LinkedIn links, and every
+   case study and write-up detail page.
 
    Rules:
    - Leave a URL as "" until you have the real one.
@@ -162,6 +162,18 @@ window.SITE = {
           ]
         }
       ]
+    }
+  ],
+
+  papers: [
+    {
+      title: "Checking Online Claims with Language Models",
+      authors: "Aarush Darne",
+      type: "Working paper",
+      date: "1 Jan 2027",
+      datetime: "2027-01-01",
+      summary: "This working paper looks at how a claim-checking system can use a language model without trusting it completely. It describes a prototype in which the model proposes a verdict from web evidence, and fixed rules in code confirm quotes, limit confidence and return Inconclusive when no quote backs the verdict. Accuracy has not yet been measured on a labelled test set.",
+      doi: "10.5281/zenodo.25837244"
     }
   ],
 
